@@ -9,6 +9,9 @@ nlab-codec = { path = "../nlab-codec" }
 tokio = { version = "1", features = ["net", "rt", "sync", "time", "macros"] }
 rand = "0.8"
 thiserror = "2"
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
 
 [dev-dependencies]
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "test-util"] }
